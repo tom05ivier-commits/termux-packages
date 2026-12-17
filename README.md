@@ -1,3 +1,4 @@
+copyright Tom05ivier-commits 
 # Termux packages
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/termux/termux-packages)
